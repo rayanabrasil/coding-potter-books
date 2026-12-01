@@ -46,7 +46,7 @@ Trabalho realizado individualmente.
 - Tarefas registradas nas Issues do repositório.
 - A configuração inicial foi enviada para a `main`.
 - Branch `buscar-livros`: código do catálogo, integrado por Pull Request.
-- Branch `documentacao`: README e capturas de tela, integrados por Pull Request.
+- Branch `documentacao`: README com a documentação do projeto, integrado por Pull Request.
 
 ## Testes realizados
 | Teste | Resultado | Observações |
